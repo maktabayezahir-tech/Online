@@ -1,0 +1,25 @@
+{
+ "name": "মাকতাবায়ে জহির",
+ "short_name": "মাকতাবায়ে জহির",
+ "description": "নির্ভরযোগ্য কিতাব, সহজ অনলাইন অর্ডার",
+ "lang": "bn",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fcf8f3",
+ "theme_color": "#c9505b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
